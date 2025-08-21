@@ -1,0 +1,15 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Головна";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Вітаємо у нашій бібліотеці!</h1>
+    <p class="lead">Це простий веб-додаток для управління книгами.</p>
+    <hr />
+    <h4>Статистика бібліотеки:</h4>
+    <p>Загальна кількість книг: <strong>@Model.TotalBooks</strong></p>
+    <p>Книг доступно для видачі: <strong class="text-success">@Model.AvailableBooks</strong></p>
+    <p>Книг на руках у читачів: <strong class="text-danger">@Model.UnavailableBooks</strong></p>
+</div>

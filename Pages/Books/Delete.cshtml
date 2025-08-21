@@ -1,0 +1,20 @@
+@page "{id:int}"
+@model MyLibrary.Pages.Books.DeleteModel
+@{
+    ViewData["Title"] = "Видалення книги";
+}
+
+<h1>Видалення</h1>
+
+<h3 class="text-danger">Ви впевнені, що хочете видалити цю книгу?</h3>
+<div>
+    <h4>@Model.Book.Title</h4>
+    <p><strong>Автор:</strong> @Model.Book.Author</p>
+    <hr />
+
+    <form method="post">
+        <input type="hidden" asp-for="Book.Id" />
+        <input type="submit" value="Видалити" class="btn btn-danger" /> |
+        <a asp-page="./Index">Скасувати і повернутися до списку</a>
+    </form>
+</div>
